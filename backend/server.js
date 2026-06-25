@@ -9,7 +9,10 @@ app.use(cors());
 app.use(express.json());
 
 app.use("/patients", patientRoutes);
+app.get("/", (req,res)=>{
+   res.send("Hospital Management System Running");
+});
 
-app.listen(9000, ()=>{
+app.listen(3000, ()=>{
     console.log("Server Running on Port 3000");
 });
